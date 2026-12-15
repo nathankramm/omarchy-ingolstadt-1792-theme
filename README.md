@@ -152,4 +152,6 @@ Montanvert is painted over a public-domain photograph of the Mer de Glace from M
 
 London is painted over a public-domain watercolour, *The Thames at Greenwich*, after John Robert Cozens (composition 1792; Victoria and Albert Museum, P.28-1934).
 
+Releases on X: [@EpistoAI](https://x.com/EpistoAI)
+
 *"And now, once again, I bid my hideous progeny go forth and prosper."* — Mary Shelley, 1831
